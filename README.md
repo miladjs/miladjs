@@ -1,132 +1,31 @@
-<h1 align="center">
-  Hi <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> I'm Milad Roknadini
-</h1>
+<div align="center">
 
-<h3 align="center">Frontend Developer focused on modern web experiences with React, Next.js, TypeScript, and growing backend expertise in Express.js & Go</h3>
+<a href="https://miladjs.com"><img src="./assets/header.svg" width="100%" alt="Milad Roknadini — Full-Stack JavaScript & TypeScript Developer" /></a>
 
-<p align="center">
-  <a href="https://miladjs.com" target="_blank">
-    <img src="https://img.shields.io/badge/Website-miladjs.com-000000?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" />
-  </a>
-  <a href="https://www.linkedin.com/in/roknadini/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Roknadini-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:miladdesi@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://dribbble.com/miladjs" target="_blank">
-    <img src="https://img.shields.io/badge/Dribbble-miladjs-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white" alt="Dribbble" />
-  </a>
-</p>
+<img src="./assets/why-javascript.svg" width="100%" alt="Why I love JavaScript: one language end to end, fast iteration, the biggest ecosystem, TypeScript reliability" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=miladjs&label=Profile%20Views&color=0e75b6&style=flat" alt="miladjs" />
-</p>
+</div>
 
----
+<br />
 
-## 🚀 About Me
+<img src="./assets/stack.svg" width="100%" alt="Tech stack: JavaScript, TypeScript, React, Next.js, Tailwind CSS, Sass, Node.js, Express, MongoDB, MySQL, Docker, Linux; AI tools: Claude, Claude Code, ChatGPT / GPT, Google Antigravity, Cursor, OpenAI Codex; AI I build with: Anthropic SDK, OpenAI SDK, Gemini API, MCP, multi-agent orchestration, AI chatbots & gateways, spec-driven workflows (AGENTS.md, CLAUDE.md, OpenSpec)" />
 
-- 🔹 Frontend Developer passionate about building fast, modern, and user-friendly web applications
-- 🔹 Working mainly with **Next.js**, **React**, and **TypeScript**
-- 🔹 Expanding my backend skills with **Express.js**, **Node.js**, and **Golang**
-- 🔹 Experienced with **MongoDB**, **Docker**, and **Linux servers**
-- 🔹 Interested in scalable web-based products and clean project architecture
-- 🔹 Open to collaboration on **React**, **Next.js**, **TypeScript**, **Express.js**, and **Go** projects
-- 🔹 Website: **[miladjs.com](https://miladjs.com)**
-- 🔹 Reach me at: **miladdesi@gmail.com**
+<br />
 
----
+<div align="center">
 
-## 🛠 Tech Stack
-
-### Languages
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
-</p>
-
-### Frontend
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
-</p>
-
-### Backend
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/Golang-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Golang" />
-</p>
-
-### Databases
-<p>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-</p>
-
-### Tools
-<p>
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black" alt="Webpack" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" alt="GitHub Actions" />
-</p>
-
-### Other Skills
-- 🔸 Object-Oriented Programming (OOP)
-- 🔸 Linux Server Management
-
----
-
-## 🌍 Connect With Me
+<a href="https://miladjs.com"><img src="./assets/journey.svg" width="100%" alt="My journey: Graphic Designer → PHP & WordPress Developer → Frontend JavaScript Developer → Full-Stack JavaScript & TypeScript Developer" /></a>
 
 <p>
-  <a href="https://miladjs.com" target="_blank">Website</a> •
-  <a href="https://www.linkedin.com/in/roknadini/" target="_blank">LinkedIn</a> •
-  <a href="https://dribbble.com/miladjs" target="_blank">Dribbble</a> •
-  <a href="mailto:miladdesi@gmail.com" target="_blank">Gmail</a>
+  <a href="https://miladjs.com"><img src="./assets/link-website.svg" height="36" alt="miladjs.com" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/roknadini/"><img src="./assets/link-linkedin.svg" height="36" alt="LinkedIn: in/roknadini" /></a>&nbsp;
+  <a href="mailto:miladdesi@gmail.com"><img src="./assets/link-email.svg" height="36" alt="miladdesi@gmail.com" /></a>
 </p>
 
----
+<img src="./assets/now.svg" width="100%" alt="Now: building full-stack apps with Next.js + Node.js plus AI agents, chatbots and MCP tools in TypeScript; exploring multi-agent orchestration and spec-driven development (AGENTS.md, CLAUDE.md, OpenSpec); open to full-stack JS/TS projects and AI integrations." />
 
-## 📊 GitHub Stats
+<br />
 
-<details>
-  <summary><b>🏆 GitHub Stats</b></summary>
-  <br />
-  <p align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=miladjs&theme=dracula" alt="GitHub Streak" />
-    <br /><br />
-    <img src="https://github-readme-stats.vercel.app/api?username=miladjs&show_icons=true&theme=dracula" alt="GitHub Stats" />
-    <br /><br />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=miladjs&layout=compact&theme=dracula" alt="Top Languages" />
-  </p>
-</details>
+<img src="https://komarev.com/ghpvc/?username=miladjs&label=profile%20views&color=21262D&style=flat-square" alt="Profile views" />
 
----
-
-## ⏱ Coding Activity
-
-<details>
-  <summary><b>🕛 Coding Time</b></summary>
-
-  <!--START_SECTION:waka-->
-  <!--END_SECTION:waka-->
-
-</details>
-
----
-
-## ☕ Support
-
-<p>
-  <a href="https://www.buymeacoffee.com/miladjs">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="40" width="160" alt="miladjs" />
-  </a>
-</p>
+</div>

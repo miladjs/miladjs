@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-label="Terminal: why I love JavaScript. One language end to end, fast iteration, the biggest ecosystem, TypeScript reliability.">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .typer { animation: type 1.3s steps(22) .5s forwards; }
+    .line { opacity: 0; animation: show .35s ease-out forwards; }
+    .l1 { animation-delay: 2.1s; } .l2 { animation-delay: 2.6s; } .l3 { animation-delay: 3.1s; }
+    .l4 { animation-delay: 3.6s; } .l5 { animation-delay: 4.1s; } .l6 { animation-delay: 4.8s; }
+    .l7 { animation-delay: 5.4s; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    .cur1 { animation: move 1.3s steps(22) .5s forwards, hide .01s 1.9s forwards; }
+    @keyframes type { to { transform: translateX(212px) } }
+    @keyframes move { to { transform: translateX(212px) } }
+    @keyframes hide { to { opacity: 0 } }
+    @keyframes show { from { opacity: 0; transform: translateY(4px) } to { opacity: 1; transform: translateY(0) } }
+    @keyframes blink { 50% { opacity: 0 } }
+  </style>
+
+  <rect x=".5" y=".5" width="999" height="379" rx="14" fill="#0d1117" stroke="#30363d"/>
+  <path d="M1 44 V15 a14 14 0 0 1 14 -14 H985 a14 14 0 0 1 14 14 V44 Z" fill="#161b22"/>
+  <line x1="1" y1="44" x2="999" y2="44" stroke="#30363d"/>
+  <circle cx="26" cy="22" r="6.5" fill="#ff5f57"/>
+  <circle cx="48" cy="22" r="6.5" fill="#febc2e"/>
+  <circle cx="70" cy="22" r="6.5" fill="#28c840"/>
+  <text x="500" y="27" text-anchor="middle" class="sans" font-size="13" fill="#8b949e">~/miladjs — why-javascript.js</text>
+
+  <g class="mono" font-size="16">
+    <!-- command -->
+    <text x="30" y="84"><tspan fill="#28c840">➜</tspan><tspan fill="#58a6ff" dx="10">~</tspan><tspan fill="#c9d1d9" dx="10">node why-javascript.js</tspan></text>
+    <rect class="typer" x="77" y="68" width="216" height="22" fill="#0d1117"/>
+    <g class="cur1"><rect class="cursor" x="77" y="70" width="9" height="19" fill="#F7DF1E"/></g>
+
+    <text class="line l1" x="30" y="124" fill="#8b949e">// Why I love JavaScript ♥</text>
+
+    <g class="line l2">
+      <text x="30" y="160" fill="#28c840">✔</text>
+      <text x="56" y="160" fill="#F7DF1E" font-weight="700">One language, end to end</text>
+      <text x="340" y="160" fill="#c9d1d9">React / Next.js UI  →  Node.js / Express API  →  bots  →  AI</text>
+    </g>
+    <g class="line l3">
+      <text x="30" y="192" fill="#28c840">✔</text>
+      <text x="56" y="192" fill="#F7DF1E" font-weight="700">Fast iteration</text>
+      <text x="340" y="192" fill="#c9d1d9">idea → running code in minutes, perfect for vibe coding</text>
+    </g>
+    <g class="line l4">
+      <text x="30" y="224" fill="#28c840">✔</text>
+      <text x="56" y="224" fill="#F7DF1E" font-weight="700">Biggest ecosystem</text>
+      <text x="340" y="224" fill="#c9d1d9">npm + first-class SDKs from Anthropic, OpenAI &amp; Google</text>
+    </g>
+    <g class="line l5">
+      <text x="30" y="256" fill="#28c840">✔</text>
+      <text x="56" y="256" fill="#F7DF1E" font-weight="700">TypeScript reliability</text>
+      <text x="340" y="256" fill="#c9d1d9">types + safe refactors make that speed production-ready</text>
+    </g>
+
+    <text class="line l6" x="30" y="300"><tspan fill="#8b949e">verdict:</tspan><tspan fill="#a5d6ff" dx="10">"JavaScript, everywhere."</tspan><tspan fill="#8b949e" dx="10">— 4 passed, 0 failed</tspan></text>
+
+    <g class="line l7">
+      <text x="30" y="344"><tspan fill="#28c840">➜</tspan><tspan fill="#58a6ff" dx="10">~</tspan></text>
+      <rect class="cursor" x="58" y="330" width="9" height="19" fill="#F7DF1E"/>
+    </g>
+  </g>
+</svg>
